@@ -1,4 +1,4 @@
-# old-9i
+# 9i-old
 
 Old, unmaintained project. No longer developed.
 
